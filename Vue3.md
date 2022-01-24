@@ -13,3 +13,8 @@
 2. src 밑에 router.js 생성
 3. main.js 열어서 router 셋팅
 4. App.vue 열어서 <router-view /> 셋팅
+
+### UI framework
+Vuetify랑 Quasar랑 고민하다가 Vuetify3를 써보려 했었는데, 아직 stable이 아니라 그런가 빌드하다가 Cannot find module 'fs/promises' 에러 만나서 포기하고 Quasar로 정했다.
+1. vue add quasar
+  처음에 기본 셋팅 여부 묻길래 Y 했다가 또 vue3랑 안맞아서 다시 밀고 N로 했다...
