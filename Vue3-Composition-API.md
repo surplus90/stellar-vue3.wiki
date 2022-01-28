@@ -1,4 +1,4 @@
-*공부하려고 내맘대로 번역 시작. 오역 난무🙄*
+*공부하려고 내맘대로 번역 시작. 오역/의역 난무🙄*
 
 (출처) https://www.vuemastery.com/courses/vue-3-essentials/why-the-composition-api/
 
