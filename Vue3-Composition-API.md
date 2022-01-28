@@ -1,3 +1,7 @@
+*공부하려고 내맘대로 번역 시작. 오역 난무🙄*
+
+(출처) https://www.vuemastery.com/courses/vue-3-essentials/why-the-composition-api/
+
 # 왜 컴포지션 API 인가?
 Vue3 컴포지션 API에 대해 약간의 혼동이 있었습니다. 하지만 이 레슨을 마치면 Vue2의 한계와 몇 가지 문제들을 어떻게 해결했는지 명확해 질 것입니다.
 
